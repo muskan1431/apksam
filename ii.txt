@@ -1,1 +1,1 @@
-{'updateVer':'9082', 'displayText':'Download SnapchatPro Antiban 27', 'displayType':'link', 'videoLink':'https://apksam.com/5554483808297153799.mp4', 'other':'https://www.apkchat.pro/?m=1'}
+{'updateVer':'9088', 'displayText':'Download Latest Update V16.15 ', 'displayType':'link', 'videoLink':'https://apksam.com/5554483808297153799.mp4', 'other':'https://www.instmod.com/2026/09/instapro-apk-1580-download-base-update_7.html?m=1'}
